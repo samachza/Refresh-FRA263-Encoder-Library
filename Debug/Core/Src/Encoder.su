@@ -1,0 +1,8 @@
+../Core/Src/Encoder.c:5:16:Encoder_ReadCounter	16	static
+../Core/Src/Encoder.c:10:14:Encoder_WrapTo2Pi	16	static
+../Core/Src/Encoder.c:25:13:Encoder_UpdateNow	24	static
+../Core/Src/Encoder.c:59:6:Encoder_Init	24	static
+../Core/Src/Encoder.c:92:19:Encoder_Start	16	static
+../Core/Src/Encoder.c:102:19:Encoder_Stop	16	static
+../Core/Src/Encoder.c:112:6:Encoder_Reset	16	static
+../Core/Src/Encoder.c:135:9:Encoder_Task	24	static
